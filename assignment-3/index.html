@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Brown Vanity | The Beauty Edit</title>
+  <meta name="description" content="A curated edit of beauty essentials from The Brown Vanity.">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar navbar-expand-lg bv-navbar" aria-label="Main navigation">
+      <div class="container-fluid site-container">
+        <a class="navbar-brand brand-logo-link" href="index.html">
+          <span class="brand-wordmark">THE BROWN VANITY</span>
+          <span class="brand-tagline">Because every vanity deserves something beautiful.</span>
+        </a>
+        <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="Toggle navigation">
+        <label class="nav-toggle-label" for="nav-toggle" aria-hidden="true"><span></span><span></span><span></span></label>
+        <div class="nav-menu">
+          <ul class="navbar-nav align-items-lg-center">
+            <li class="nav-item"><a class="nav-link active" href="index.html">All Makeup</a></li>
+            <li class="nav-item"><a class="nav-link" href="#products">Face</a></li>
+            <li class="nav-item"><a class="nav-link" href="#products">Eyes</a></li>
+            <li class="nav-item"><a class="nav-link" href="#products">Lips</a></li>
+            <li class="nav-item"><a class="nav-link" href="#products">Cheeks</a></li>
+          </ul>
+          <a class="cart-link" href="cart.html" aria-label="Shopping bag"><span class="cart-symbol" aria-hidden="true">▱</span><span>Bag (<span class="cart-count">0</span>)</span></a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container-fluid site-container page-content">
+    <section class="page-intro" aria-labelledby="page-title">
+      <p class="eyebrow">THE BROWN VANITY EDIT</p>
+      <h1 id="page-title">The Beauty Edit</h1>
+      <p class="intro-copy">Considered essentials, chosen with care.</p>
+    </section>
+    <section class="shop-section" id="products" aria-label="Beauty products">
+      <div class="product-toolbar">
+        <div class="collection-heading"><span class="collection-kicker">A CONSIDERED SELECTION</span><h2>Our Current Favourites</h2></div>
+        <span class="collection-count"><span id="product-count">08</span> <span>curated pieces</span></span>
+      </div>
+      <div class="category-filter" role="group" aria-label="Filter products by category">
+        <button class="filter-label active" type="button" data-category="All">All</button>
+        <button class="filter-label" type="button" data-category="Face">Face</button>
+        <button class="filter-label" type="button" data-category="Eyes">Eyes</button>
+        <button class="filter-label" type="button" data-category="Lips">Lips</button>
+        <button class="filter-label" type="button" data-category="Cheeks">Cheeks</button>
+      </div>
+      <div class="tools-bar">
+        <input type="search" id="search-box" class="search-box" placeholder="Search products by name…" aria-label="Search products by name">
+        <button type="button" id="sort-btn" class="btn-sort">Sort by price</button>
+      </div>
+      <p id="loading-message" class="no-results">Loading our collection…</p>
+      <p id="no-results" class="no-results" hidden>No products found</p>
+      <div class="row g-4 product-grid" id="product-grid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container-fluid site-container footer-inner">
+      <div class="footer-brand-block"><p class="footer-brand">THE BROWN VANITY</p><p class="footer-tagline">Because every vanity deserves something beautiful.</p><p class="footer-description">A thoughtfully curated edit of beauty and little luxuries, selected to make everyday routines feel special.</p></div>
+      <div class="footer-column"><h2>Explore</h2><a href="index.html">All Makeup</a><a href="#products">Our collection</a></div>
+      <div class="footer-column"><h2>Our Policies</h2><span>Shipping &amp; Delivery</span><span>Returns &amp; Exchanges</span><span>Authenticity Promise</span></div>
+      <div class="footer-column"><h2>Contact Us</h2><a href="https://www.instagram.com/thebrownvanityofficial/" target="_blank" rel="noopener">Instagram</a><a href="mailto:thebrownvanityofficial@gmail.com">Email Us</a></div>
+      <p class="copyright">© 2026 The Brown Vanity. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>

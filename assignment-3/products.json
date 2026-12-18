@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "name": "Everyday Rose Blush",
+    "category": "Cheeks",
+    "price": 2499,
+    "image": "images/picture1.jpg",
+    "description": "A softly-toned dual blush compact for adding a natural flush to your everyday makeup. Its two complementary pink shades can be worn separately or blended together."
+  },
+  {
+    "id": 2,
+    "name": "Colour Story Eyeshadow Palette",
+    "category": "Eyes",
+    "price": 1799,
+    "image": "images/picture2.jpg",
+    "description": "A playful collection of colourful eyeshadow shades for creating looks from subtle accents to expressive statement eyes."
+  },
+  {
+    "id": 3,
+    "name": "Lava Lip Oil",
+    "category": "Lips",
+    "price": 2199,
+    "image": "images/picture3.jpg",
+    "description": "A clear glossy lip oil with a pink tint, in a sleek, easy-to-carry tube. A simple finishing touch for a fresh everyday look."
+  },
+  {
+    "id": 4,
+    "name": "The Glam Makeup Palette",
+    "category": "Face",
+    "price": 1499,
+    "image": "images/picture4.jpg",
+    "description": "A versatile makeup palette with a selection of coordinated shades for creating a complete, polished look."
+  },
+  {
+    "id": 5,
+    "name": "Beaulis Face Primer",
+    "category": "Face",
+    "price": 5499,
+    "image": "images/picture5.jpg",
+    "description": "A lightweight face primer designed to prepare the skin for makeup application and help create a smoother-looking base."
+  },
+  {
+    "id": 6,
+    "name": "Beauty Bomb Lip Oil",
+    "category": "Lips",
+    "price": 1999,
+    "image": "images/picture6.jpg",
+    "description": "A clear lip oil with a playful bright-yellow cap. Wear it alone for a glossy finish or layer it over your favourite lip colour."
+  },
+  {
+    "id": 7,
+    "name": "Lamel Blush",
+    "category": "Cheeks",
+    "price": 1599,
+    "image": "images/picture7.jpg",
+    "description": "A compact cheek colour in a rich rosy shade, made for adding warmth and dimension to your makeup."
+  },
+  {
+    "id": 8,
+    "name": "Mermaid's Heart Highlighter",
+    "category": "Face",
+    "price": 2299,
+    "image": "images/picture8.jpg",
+    "description": "A heart-shaped, multi-toned highlighter with luminous shades that can be swirled together for a radiant finish."
+  }
+]
