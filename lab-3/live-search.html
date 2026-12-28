@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Live Product Search | Lab 3</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 40px 20px; font-family: Arial, sans-serif; background: #f4f6f8; color: #222; }
+    main { max-width: 620px; margin: 0 auto; padding: 30px; background: white; border-radius: 14px; box-shadow: 0 8px 25px #00000012; }
+    h1 { margin-top: 0; }
+    p { color: #666; }
+    input { width: 100%; padding: 13px 14px; margin: 12px 0 20px; border: 1px solid #bbb; border-radius: 8px; font-size: 1rem; }
+    input:focus { outline: 2px solid #7899c5; border-color: #7899c5; }
+    ul { list-style: none; padding: 0; margin: 0; }
+    li { padding: 13px 14px; margin-bottom: 8px; background: #f1f4f8; border-radius: 7px; }
+    #resultMessage { min-height: 20px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Live Product Search</h1>
+    <p>Type in the search box to filter the product list instantly.</p>
+    <label for="searchInput">Search products</label>
+    <input id="searchInput" type="search" placeholder="For example, lipstick..." autocomplete="off">
+    <p id="resultMessage" aria-live="polite">Showing all 10 products.</p>
+    <ul id="productList"></ul>
+  </main>
+
+  <script>
+    const products = [
+      "Lipstick",
+      "Foundation",
+      "Mascara",
+      "Face Powder",
+      "Blush",
+      "Eyeliner",
+      "Concealer",
+      "Makeup Brush Set",
+      "Moisturizer",
+      "Sunscreen"
+    ];
+
+    const searchInput = document.getElementById("searchInput");
+    const productList = document.getElementById("productList");
+    const resultMessage = document.getElementById("resultMessage");
+
+    function displayProducts(items) {
+      productList.innerHTML = "";
+
+      if (items.length === 0) {
+        resultMessage.textContent = "No products found.";
+        return;
+      }
+
+      items.forEach(function (product) {
+        const listItem = document.createElement("li");
+        listItem.textContent = product;
+        productList.appendChild(listItem);
+      });
+
+      resultMessage.textContent = "Showing " + items.length + " of " + products.length + " products.";
+    }
+
+    searchInput.addEventListener("input", function () {
+      const searchText = searchInput.value.trim().toLowerCase();
+      const filteredProducts = products.filter(function (product) {
+        return product.toLowerCase().includes(searchText);
+      });
+      displayProducts(filteredProducts);
+    });
+
+    displayProducts(products);
+  </script>
+</body>
+</html>
