@@ -1,0 +1,26 @@
+{
+  "name": "the-brown-vanity-assignment-4",
+  "version": "1.0.0",
+  "description": "The Brown Vanity REST API, MongoDB database and authenticated checkout",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "node --watch server/server.js"
+  },
+  "keywords": [
+    "express",
+    "mongodb",
+    "rest-api",
+    "authentication"
+  ],
+  "author": "Mahum Riaz",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.13.7"
+  }
+}
