@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your Bag | The Brown Vanity</title>
+  <meta name="description" content="Review the carefully curated pieces in your Brown Vanity bag.">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <%- include("partials/header") %>
+  <%- include("partials/flash-messages", { successMessages, errorMessages }) %>
+
+  <main class="container-fluid site-container cart-page">
+    <section class="cart-intro">
+      <p class="eyebrow">THE BROWN VANITY</p>
+      <h1>Your Bag</h1>
+      <p class="intro-copy">A closer look at the pieces you've chosen.</p>
+    </section>
+
+    <% if (items.length === 0) { %>
+      <section class="empty-cart">
+        <p class="empty-cart-title">Your cart is empty</p>
+        <p class="intro-copy">There is nothing in your bag just yet.</p>
+        <a class="btn btn-brown empty-cart-button" href="/">Return to the shop</a>
+      </section>
+    <% } else { %>
+      <section class="cart-layout" aria-label="Shopping cart">
+        <div class="cart-items">
+          <% items.forEach((item) => { %>
+            <article class="cart-item">
+              <a class="cart-item-image" href="/products/<%= item.product._id %>">
+                <img src="/images/<%= item.product.image %>" alt="<%= item.product.name %>">
+              </a>
+              <div class="cart-item-details">
+                <p class="cart-item-category"><%= item.product.category %></p>
+                <h2><a href="/products/<%= item.product._id %>"><%= item.product.name %></a></h2>
+                <p class="cart-item-price">Rs. <%= Number(item.product.price).toFixed(2) %></p>
+                <p class="cart-item-quantity">Quantity: <%= item.quantity %></p>
+              </div>
+              <div class="cart-line-total">
+                <span>Line total</span>
+                <strong>Rs. <%= Number(item.lineTotal).toFixed(2) %></strong>
+              </div>
+            </article>
+          <% }); %>
+        </div>
+
+        <aside class="cart-summary">
+          <p class="summary-eyebrow">ORDER SUMMARY</p>
+          <h2>At a glance</h2>
+          <div class="summary-row">
+            <span>Subtotal</span>
+            <strong>Rs. <%= Number(subtotal).toFixed(2) %></strong>
+          </div>
+          <div class="summary-row">
+            <span>Shipping</span>
+            <strong><%= shipping === 0 ? "Free" : "Rs. " + shipping.toFixed(2) %></strong>
+          </div>
+          <div class="summary-row summary-grand-total">
+            <span>Grand total</span>
+            <strong>Rs. <%= Number(grandTotal).toFixed(2) %></strong>
+          </div>
+
+          <% if (subtotal < freeShippingThreshold) { %>
+            <p class="free-shipping-note">
+              Add Rs. <%= Number(amountUntilFreeShipping).toFixed(2) %> more for free shipping.
+            </p>
+          <% } else { %>
+            <p class="free-shipping-note free-shipping-achieved">You've unlocked complimentary shipping.</p>
+          <% } %>
+          <a class="btn btn-brown continue-shopping" href="/">Continue shopping</a>
+        </aside>
+      </section>
+    <% } %>
+  </main>
+
+  <%- include("partials/footer") %>
+</body>
+</html>
