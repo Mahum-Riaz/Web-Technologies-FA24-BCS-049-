@@ -1,0 +1,10 @@
+<% if ((successMessages && successMessages.length) || (errorMessages && errorMessages.length)) { %>
+  <section class="container-fluid site-container flash-area" aria-live="polite">
+    <% (successMessages || []).forEach((message) => { %>
+      <p class="flash-message flash-success"><%= message %></p>
+    <% }); %>
+    <% (errorMessages || []).forEach((message) => { %>
+      <p class="flash-message flash-error"><%= message %></p>
+    <% }); %>
+  </section>
+<% } %>
