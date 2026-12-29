@@ -1,0 +1,22 @@
+{
+  "name": "the-brown-vanity-final",
+  "version": "1.0.0",
+  "description": "The Brown Vanity e-commerce project - Web Technologies lab final",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "seed": "node seed.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "ejs": "^3.1.10",
+    "express": "^4.22.3",
+    "mongoose": "^8.24.15",
+    "express-session": "^1.18.1",
+    "connect-flash": "^0.1.1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
